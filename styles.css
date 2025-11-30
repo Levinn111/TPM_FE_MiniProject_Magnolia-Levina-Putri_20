@@ -1,0 +1,152 @@
+/* IMPORT FONT */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* BODY */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: url("vivid-blurred-colorful-wallpaper-background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* TOP NAV */
+.top-nav {
+  width: 100%;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.nav-button {
+  padding: 10px 25px;
+  border: 1px solid black;
+  border-radius: 4px;
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+  background: transparent;
+}
+
+/* CONTAINER */
+.container {
+  width: 80%;
+  margin: auto;
+  margin-top: 40px;
+  display: flex;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+/* LEFT IMAGE */
+.left-image {
+  width: 50%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* RIGHT BOX */
+.right-box {
+  width: 50%;
+  padding: 40px;
+}
+
+.title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #5070e9;
+}
+
+.blue {
+  color: #5070e9;
+}
+
+/* FORM */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 12px;
+  margin-top: 20px;
+  opacity: 0.7;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #555;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* CHECKBOX */
+.checkbox-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+/* BUTTON */
+.primary-btn {
+  background: black;
+  color: white;
+  padding: 14px;
+  border: none;
+  margin-top: 25px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* DIVIDER */
+.or {
+  text-align: center;
+  margin: 25px 0 10px;
+  opacity: 0.6;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icons img {
+  width: 33px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  opacity: 0.7;
+  font-size: 12px;
+}
+
+/* PASSWORD FIELD (NO JS) */
+.password-wrapper {
+  position: relative;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+.toggle-password:hover {
+  opacity: 1;
+}
